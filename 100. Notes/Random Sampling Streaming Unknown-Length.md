@@ -65,15 +65,15 @@ The second point means that the element are drawn with probability $m/n$. Let's 
 > $$
 > \mathcal{P}(S[n] \in R) = \frac{m}{n}
 > $$
-> 2. **Probabilità per un elemento precedente** $S[j]$ **(con** $j < n$**)**: L'elemento $S[j]$ risiede nel serbatoio dopo $n$ passi se e solo se: 
+> 2. **Probabilità per un elemento precedente** $S[j]$ **(con** $j < n$**)**: L'elemento $S[j]$ risiede nel in $R$ dopo $n$ passi se e solo se: 
 > $$
 > \text{Risiedeva in R al passo n-1} \:\:\: AND \:\:\: \text{Non viene rimosso al passo } n.
 > $$
 > 
 >La probabilita che risieda in R al passo n-1 e $\frac{m}{n-1}$ per ipotesi induttiva, mentre la rimozione **non avviene** in due casi indipendenti:
 >
-> 1. $S[n]$ non viene selezionato per entrare nel serbatoio (avviene con probabilità $1 - \frac{m}{n}$).
-> 2. $S[n]$ viene selezionato, ma la posizione da rimpiazzare $h$ NON è la posizione occupata da $S[j]$ (avviene con probabilità $\frac{m}{n} \times \frac{m-1}{m}$).
+> 3. $S[n]$ non viene selezionato per entrare nel serbatoio (avviene con probabilità $1 - \frac{m}{n}$).
+> 4. $S[n]$ viene selezionato, ma la posizione da rimpiazzare $h$ NON è la posizione occupata da $S[j]$ (avviene con probabilità $\frac{m}{n} \times \frac{m-1}{m}$).
 > 
 > Sommando le probabilità dei due casi di mantenimento: 
 > $$

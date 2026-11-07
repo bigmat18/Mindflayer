@@ -23,7 +23,7 @@ We want to search the prefix $P$ into the dictionary $D$, or, searching for the 
 $$
 b=\frac{x_m - x_1 +1}{m}
 $$
-3. We havce as many bins as dictionaru strings, and:
+3. We have as many bins as dictionar strings, and:
 $$
 B_i = [x_1 + (i-1)b, x_1 + ib]
 $$

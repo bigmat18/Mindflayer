@@ -15,7 +15,7 @@ QUICKSORT is frequently referred to as an in-place sorter, because it does not u
 
 In fact, at each recursive call, the operating system **must allocate space to save the local variables of the caller**, in order to retrieve them whenever the recursive call ends.
 
-Each recursive call has a space cost of $\Theta(1)$, which has to be mul- tiplied by the number of nested calls QUICKSORT can issue on an array `S[1, n]`. This number can be $\Theta(n)$ in the worst case.
+Each recursive call has a space cost of $\Theta(1)$, which has to be multiplied by the number of nested calls QUICKSORT can issue on an array `S[1, n]`. This number can be $\Theta(n)$ in the worst case.
 
 ![[Pasted image 20261025223002.png]]
 

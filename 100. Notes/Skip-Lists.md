@@ -55,7 +55,7 @@ Regards the **time complexity**:
 ### Number of Levels
 Now let's formalize the intuition for the time complexity. First of all let's assume the keys are the integers 1 through $n$, and let $L(x)$ be the number of levels of the skip list that contain some search key $x$ (not counting the bottom level).
 
-Each new copy of a node $x$ is created with probability $1/2$ from the previous level. We can compute the expected value of $L(x)$ recursively:
+Each **new copy of a node $x$ is created with probability $1/2$ from the previous level.** We can compute the expected value of $L(x)$ recursively:
 $$
 E[L(x)] = \frac{1}{2} \cdot 0 + \frac{1}{2}(1 + E[L(x)])
 $$
@@ -79,8 +79,7 @@ $$
 E[L] = \sum_{\ell=1}^{\lg n} Pr[L \ge \ell] + \sum_{\ell = \lg n + 1}^{\infty} Pr[L \ge \ell]
 $$
 - **Prima parte (**$\ell \le \lg n$**):** Maggioriamo ogni probabilità con $1$ (poiché le probabilità non possono superare 1): $$ \sum_{\ell=1}^{\lg n} Pr[L \ge \ell] \le \lg n $$
-- **Seconda parte (**$\ell \ge \lg n + 1$**):** Sostituiamo il bound derivato dall'Union Bound $Pr[L \ge \ell] \le \frac{n}{2^\ell}$: $$ \sum_{\ell = \lg n + 1}^{\infty} Pr[L \ge \ell] \le \sum_{\ell = \lg n + 1}^{\infty} \frac{n}{2^\ell} $$
-Ponendo il cambio di indice $i = \ell - \lg n$ (ovvero $\ell = \lg n + i$), la sommatoria diventa: 
+- **Seconda parte (**$\ell \ge \lg n + 1$**):** Sostituiamo il bound derivato dall'Union Bound $Pr[L \ge \ell] \le \frac{n}{2^\ell}$: $$ \sum_{\ell = \lg n + 1}^{\infty} Pr[L \ge \ell] \le \sum_{\ell = \lg n + 1}^{\infty} \frac{n}{2^\ell} $$Ponendo il cambio di indice $i = \ell - \lg n$ (ovvero $\ell = \lg n + i$), la sommatoria diventa: 
 $$
 \sum_{i=1}^{\infty} \frac{n}{2^{\lg n + i}} = \sum_{i=1}^{\infty} \frac{n}{n \cdot 2^i} = \sum_{i=1}^{\infty} \frac{1}{2^i} = 1
 $$

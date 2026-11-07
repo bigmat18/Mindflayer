@@ -59,7 +59,7 @@ We can demonstrate this in the following way:
 > - A phase is over when $U$ is full of $M$ elements $\Longrightarrow$ so the $\tau$ elements read:
 > 	- $M$ will be in $U$
 > 	- $\tau - M$ will be in $H$
-> - The final length of a run is determinated by the first $M$ starting elements + $\tau - M$ adding elemetnts entranti in $H$ during the scan: $$fianl_lenght = M + (\tau - M) = \tau$$
+> - The final length of a run is determinated by the first $M$ starting elements + $\tau - M$ adding elemetnts entranti in $H$ during the scan: $$\text{fianl\_lenght} = M + (\tau - M) = \tau$$
 > - Assuming that $\mathbb(P)(\text{go to U or H}) = 1/2$ we will have that half items are going in $H$ and half in $U$: $$\tau/2 = M \Longrightarrow \tau = 2M$$
 
 Using the Snow-flow for the formation of sorted runs Merge-Sort takes an average I/O complexity:

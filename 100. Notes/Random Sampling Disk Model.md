@@ -35,7 +35,7 @@ Now let's try to improve this algorithm in terms of **I/Os** and **space** resou
 This algorithm is more simple but it has some important aspect to be careful:
 1. The choose of the **Dictionary implementation** is essential in the time complexity of the algorithm, exists many differents way to do that. We have choosen this: 
 	Implementando $\mathcal{D}$ tramite una **Hash Table** di dimensione $\Theta(m)$ con liste di trabocco (chaining) e una funzione di hash universale, ogni ricerca ed inserimento richiede $O(1)$ tempo atteso e uno spazio totale di soli $O(m)$
-2.  **Resampling (Gestione Duplicati)**: Se viene estratta una posizione $p$ già presente in $\mathcal{D}$, l'estrazione viene scartata e ripetuta.
+2. **Resampling (Gestione Duplicati)**: Se viene estratta una posizione $p$ già presente in $\mathcal{D}$, l'estrazione viene scartata e ripetuta.
 	- La probabilità di estrarre un duplicato è $\frac{|\mathcal{D}|}{n} \le \frac{m}{n} < \frac{1}{2}$ (assumendo senza perdita di generalità $m < n/2$; se $m > n/2$, si risolve il problema complementare selezionando gli $n-m$ elementi da non campionare)10.
 	- Di conseguenza, il numero atteso di tentativi di estrazione per ogni nuovo elemento è costante ($\le 2$)
 

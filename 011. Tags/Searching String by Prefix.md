@@ -1,4 +1,4 @@
 - [[Prefix Search Problem]]
 - [[Interpolation Search]]
 - [[Compacted Trie]]
-- [[Prefix Search Problem]]
+- [[Patricia Trie]]

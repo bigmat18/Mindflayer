@@ -28,7 +28,7 @@ This bound is not optimal, because the base of the logarithm we have a different
 - Nel bound ottimale la base è $M/B$
 - Nel Disk Striping la base scende a $M/DB$
 
-Poiché la base del logaritmo si rimpicciolisce da $M/B$ a $M/DB$, il numero di passaggi completi sui dati aumenta3. Il rapporto tra il bound ottimale e quello del Disk Striping è pari a $1 - \log_{M/B} D$. 
+Poiché la base del logaritmo si rimpicciolisce da $M/B$ a $M/DB$, il numero di passaggi completi sui dati aumenta. Il rapporto tra il bound ottimale e quello del Disk Striping è pari a $1 - \log_{M/B} D$. 
 
 $$\frac{\text{lower bound (ottimale)}}{\text{disk striping}} = \frac{\frac{n}{DB} \log_{M/B} \frac{n}{M}}{\frac{n}{DB} \log_{M/DB} \frac{n}{M}} = \frac{\log_{M/B} \left(\frac{n}{M}\right)}{\log_{M/DB} \left(\frac{n}{M}\right)}$$
 applichiamo il cambio di base al logaritmo denominatore:

@@ -23,9 +23,9 @@ We want to search the prefix $P$ into the dictionary $D$, or, searching for the 
 $$
 b=\frac{x_m - x_1 +1}{m}
 $$
-3. We have as many bins as dictionar strings, and:
+3. We have as many bins as dictionary strings, and:
 $$
-B_i = [x_1 + (i-1)b, x_1 + ib]
+B_i = \bigg[x_1 + (i-1)b, x_1 + ib\bigg)
 $$
 	in order to guarantee the constant-time access to these bins, we keep an additional array $S[1, m]$ of pointers to the first and last integers of $B_i$ in $X$.
 

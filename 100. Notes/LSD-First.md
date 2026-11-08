@@ -74,7 +74,14 @@ $$
 > 
 
 Given $n$ and $b$, we need to choose a proper value for $r$ such that the time complexity is minimized. 
-1. Since the `COUTING-SORT` uses $O(n+2^r)$ time to sort each group of $r$ digits, it is useless to use groups shorter than $\log n$, given that $O(n)$ time has to be paid in any case.
+1. Since the `COUTING-SORT` uses $O(n+2^r)$ time to sort each group of $r$ digits, it is useless to use groups shorter than $\log n$, given that $O(n)$ time has to be paid in any case. This because: Vogliamo scegliere $r$ nell'intervallo $[1, b]$ per **minimizzare $T(n, b, r)$**:
+	- **Se** $r < \log_2 n$ (es. $r = 1$ bit alla volta):
+	    - Ciascuna fase costa poco ($O(n + 2^1) = O(n)$), ma facciamo **troppe fasi** ($b$ fasi).
+	    - Il costo complessivo diventa $O(b \cdot n)$.
+	- **Se** $r > \log_2 n$ (es. $r = 2 \log_2 n$):
+	    - Riduciamo il numero di fasi ($\frac{b}{2\log_2 n}$), ma il costo di ogni singola fase **esplode** a causa dell'array dei bucket: $$n + 2^{2\log_2 n} = n + n^2 = O(n^2)$$
+	    - Il costo totale diventa $O\left(\frac{b}{2\log_2 n} \cdot n^2\right)$, che è molto peggiore.
+	
 2. So we have to choose $s$ in the interval $[\log n, b]$. A $r$ grows larger than $\log n$ the time complexity in the theorem above also increases because of the ratio $2^r / r$. So the best choise is:
 $$
 r = \Theta(\log n)

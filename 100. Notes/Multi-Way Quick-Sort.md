@@ -23,13 +23,13 @@ Each partition phase can be implemented in $O(n/B)$ I/Os by using a memory organ
 
 Poiché $k = \Theta(M/B)$, la somma di questi $1 + k$ blocchi occupa $O(M)$ celle di RAM, rispettando perfettamente la capienza della memoria interna. Ogni volta che un blocco d'uscita si riempie con $B$ elementi, viene scaricato su disco con $1$ I/O
 
-L'algoritmo legge il dataset dal disco blocco per blocco (tramite il blocco d'ingresso in RAM)1:
-1. Per ciascun elemento letto, si determina a quale dei $k$ bucket appartiene confrontandolo con i pivot $s_1, \dots, s_{k-1}$ (tramite ricerca binaria in RAM)1.
+L'algoritmo legge il dataset dal disco blocco per blocco (tramite il blocco d'ingresso in RAM):
+1. Per ciascun elemento letto, si determina a quale dei $k$ bucket appartiene confrontandolo con i pivot $s_1, \dots, s_{k-1}$ (tramite ricerca binaria in RAM).
 2. L'elemento viene inserito nel corrispondente **blocco d'uscita** in RAM associato a quel bucket.
 3. Quando un blocco d'uscita in RAM si riempie (raggiunge $B$ elementi), viene **scaricato (flushed) su disco** con 1 I/O sequenziale, e il blocco in RAM torna vuoto per accogliere i successivi elementi
 4. Una volta completata la scansione sequenziale dell'intero dataset:
 	- Sul disco si sono formati $k$ file distinti corrispondenti ai $k$ bucket.
-	- L'algoritmo viene richiamato **ricorsivamente** su ciascun bucket $B_i$4.
+	- L'algoritmo viene richiamato **ricorsivamente** su ciascun bucket $B_i$.
 	- **Caso Base**: Quando la dimensione di un bucket scende al di sotto della capacità della RAM ($\le M$), la ricorsione si arresta: il bucket viene caricato interamente in memoria interna e ordinato in RAM (es. con HeapSort o QuickSort in-memory) richiedendo solo $O(|B_i|/B)$ I/O per il caricamento
 
 La complessità d'I/O totale del Multi-way QuickSort è: 

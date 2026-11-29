@@ -33,7 +33,8 @@ We can use differents approach that will bring to different behavior:
 > - **Case 1:** $S[r]$ is smaller or greater than both $S[u]$ and $S[v]$. In this case, $S[u]$ and $S[v]$ will be compared with $S[r]$ but never with each other.
 > - **Case 2:** $S[r]$ is either $S[u]$ or $S[v]$. In this case, the two elements are going to be compared just one time (a good event: $1$).
 > - **Case 3:** $S[r]$ is between $S[u]$ and $S[v]$. The two elements are going to be split into two sub-arrays, so this is a bad event: $0$ (they will never be compared). It can also be seen as the complement of Case 2.
-> The most important case is Case 3. Since the pivot chosen will be random, the probability $p_{u,v}$ that a comparison happens will be the ratio between the positive cases (casi favorevoli) and total cases:
+>
+The most important case is Case 3. Since the pivot chosen will be random, the probability $p_{u,v}$ that a comparison happens will be the ratio between the positive cases (casi favorevoli) and total cases:
 > $$p_{u,v} = \frac{\text{Casi Favorevoli (Caso 2)}}{\text{Pivot Decisivi Totali (Caso 2 + Caso 3)}} = \frac{2}{v' - u' + 1}$$
 > 
 > This formula can also be derived with the following idea: to determine the probability of the comparison we have to determine the probability of choosing the pivot as $S[u]$ or $S[v]$:

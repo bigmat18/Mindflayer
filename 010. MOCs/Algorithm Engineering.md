@@ -31,6 +31,11 @@ Cover: https://pages.di.unipi.it/ferragina/Cover_libro_AlgoEng.png
 
 ![[Substring Search]]
 
+![[Statistical Coding]]
+
+![[Dictionary-Based Compressors]]
+
+![[Integer Coding]]
 # Resources
 - [Github Algorithm Engineering (a.a. 2026‐27)](https://github.com/ferragina/AlgorithmEngineering/wiki/Algorithm-Engineering-(a.a.-2026%E2%80%9027))
 - [[Pearls_of_Algorithm_Engineering_Ferragina_2023.pdf]]

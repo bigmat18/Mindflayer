@@ -7,5 +7,6 @@
   "textFontFamily": "Inter",
   "monospaceFontFamily": "Source Code Pro",
   "baseFontSizeAction": true,
-  "nativeMenus": false
+  "nativeMenus": false,
+  "showRibbon": true
 }

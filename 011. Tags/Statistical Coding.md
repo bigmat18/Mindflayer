@@ -1,3 +1,4 @@
-- [[Data Compression]]
+- [[Statistical Coding Introduction]]
 - [[Huffman Coding]]
+- [[Canonical Huffman Coding]]
 - [[Arithmetic Coding]]

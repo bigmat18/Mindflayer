@@ -8,7 +8,7 @@ Connection:
   - "[[Dynamic Programming]]"
 Area: "[[Master's Degree.base]]"
 ---
-# Longest Increasing Subsequnce
+W# Longest Increasing Subsequnce
 
 **Problem**: GIven an array `arr[]` of size `n`, find the length of the **Longest Increasing Sub-sequence (LIS)**. A LIS is the longest sub-sequence in which the element of the sub-sequence are sorted in stricly increasing order.
 

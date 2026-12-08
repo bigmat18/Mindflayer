@@ -36,7 +36,9 @@ Cover: https://pages.di.unipi.it/ferragina/Cover_libro_AlgoEng.png
 ![[Dictionary-Based Compressors]]
 
 ![[Integer Coding]]
+
+![[Dictionary Problem]]
 # Resources
 - [Github Algorithm Engineering (a.a. 2026‐27)](https://github.com/ferragina/AlgorithmEngineering/wiki/Algorithm-Engineering-(a.a.-2026%E2%80%9027))
 - [[Pearls_of_Algorithm_Engineering_Ferragina_2023.pdf]]
-- [[04__EricksonNotes-Treap-SL.pdf]]23dddddd
+- [[04__EricksonNotes-Treap-SL.pdf]]

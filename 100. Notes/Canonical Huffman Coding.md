@@ -29,7 +29,7 @@ $$\mathbf{fc[l] = \left\lfloor \frac{fc[l+1] + num[l+1]}{2} \right\rfloor}$$
 
 ![[Pasted image 20261130000341.png]]
 
-At the end, we will store only `fc` and `symb` for a total space complexoty that is at most $max²$ bits to store `fc` and at most $(|\sum| + max)\log_s(|\sum|+1)$ bits to encode table symb. 
+At the end, we will store only `fc` and `symb` for a total space complexity that is at most $max²$ bits to store `fc` and at most $(|\sum| + max)\log_s(|\sum|+1)$ bits to encode table symb. 
 1. So the first advantage its that we don't need to store explicitly the tree structure via pointers with a saving of $\Theta(|\sum| \log_2|\sum|)$ bits. Now in the **preamble** we can just store codeword lengths
 2. Se second important advantage is in decoding procedure which does not need to percolate the huffman tree, but only operates on the two available arrays, thus inducing at most two cache misses per decoded symbol
 
